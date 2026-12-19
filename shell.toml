@@ -1,0 +1,153 @@
+# Porchlight · porch amber for focus, translucent ocellus glass for a choice that sticks.
+[bar]
+background = "#292218"
+background-alpha = 0.97
+text = "#fbf6ed"
+active = "#ebb04e"
+size-horizontal = 28
+size-vertical = 30
+scale-with-font = true
+
+[hyprland]
+active-border = "#ebb04e #ebb04e #ebb04e #f3e1b7 #fbf6ed #cbc2b3 #8ec8ce #8ec8ce 18deg"
+active-border-foreground = "#ebb04e #f3e1b7 #fbf6ed #8ec8ce 90deg"
+
+[controls]
+normal-color = "#eee5d6"
+normal-fill-alpha = 0.04
+normal-border = "#cbc2b3"
+normal-border-alpha = 0.39
+normal-border-width = 1
+hover-cursor-color = "#8ec8ce"
+hover-cursor-fill-alpha = 0.12
+hover-cursor-border = "#8ec8ce"
+hover-cursor-border-alpha = 0.71
+hover-cursor-border-width = 1
+focus-color = "#ebb04e"
+focus-fill-alpha = 0.13
+focus-border = "hyprland.active-border"
+focus-border-alpha = 0.98
+focus-border-width = 1
+selected-color = "#8ec8ce"
+selected-fill-alpha = 0.21
+selected-border = "#a9dfe5"
+selected-border-alpha = 0.76
+selected-border-width = 1
+pressed-color = "#ebb04e"
+pressed-fill-alpha = 0.23
+selection-color = "#8ec8ce"
+selection-fill-alpha = 0.26
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+control-height = 30
+control-gap = 8
+control-padding-x = 12
+control-padding-y = 6
+input-padding-y = 8
+popup-row-height = 32
+row-gap = 6
+row-padding-x = 14
+label-gap = 5
+panel-gap = 16
+panel-padding = 20
+popup-padding = 16
+
+[font]
+base-size = 12
+title = 14
+heading = 16
+display = 24
+
+[popups]
+background = "#453c2f"
+background-alpha = 0.99
+text = "#eee5d6"
+border = "hyprland.active-border"
+border-width = 2
+border-alpha = 0.95
+
+[tooltip]
+background = "#292218"
+background-alpha = 0.98
+text = "#f5eee2"
+border = "#8ec8ce"
+border-width = 1
+border-alpha = 0.84
+
+[notifications]
+background = "#453c2f"
+background-alpha = 0.99
+text = "#f5eee2"
+border = "hyprland.active-border"
+border-width = 2
+border-alpha = 0.96
+countdown = "#ebb04e"
+
+# An amber jamb along the selected row. Keep the rest of the panel quiet.
+[launcher]
+background = "#383024"
+background-alpha = 0.98
+text = "#cbc2b3"
+scrim = "#292218"
+scrim-alpha = 0.55
+border = "hyprland.active-border"
+border-width = 2
+border-alpha = 0.98
+selected-background = "#584f42"
+selected-background-alpha = 1.0
+selected-text = "#fbf6ed"
+selected-border = "#ebb04e"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#383024"
+background-alpha = 0.98
+text = "#cbc2b3"
+scrim = "#292218"
+scrim-alpha = 0.55
+border = "hyprland.active-border"
+border-width = 2
+border-alpha = 0.98
+selected-background = "#584f42"
+selected-background-alpha = 1.0
+selected-text = "#fbf6ed"
+selected-border = "#ebb04e"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+
+[polkit]
+background = "#383024"
+background-alpha = 0.99
+text = "#eee5d6"
+text-error = "#e3be9e"
+border = "hyprland.active-border"
+border-error = "#cca88a"
+border-width = 2
+border-alpha = 1.0
+scrim = "#1b160f"
+scrim-alpha = 0.69
+accent = "#ebb04e"
+
+[lock]
+background = "#292218"
+background-alpha = 0.98
+text = "#fbf6ed"
+placeholder = "#cbc2b3"
+text-error = "#e3be9e"
+border = "#8ec8ce"
+border-active = "hyprland.active-border"
+border-error = "#cca88a"
+border-width = 2
+border-alpha = 1.0
+selection = "#8ec8ce"
+selection-alpha = 0.31
+
+[image-picker]
+text = "#fbf6ed"
+selected-border = "#ebb04e"
+selected-border-alpha = 1.0
+unselected-border = "#cbc2b3"
+unselected-border-alpha = 0.47

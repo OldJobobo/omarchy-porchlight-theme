@@ -1,0 +1,36 @@
+system: "base24"
+name: "Porchlight"
+slug: "porchlight"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- from the wing shadow to the filament ---
+  base00: "#383024" # Moth Umber    - default background
+  base01: "#453C2F" # Cedar Sash    - lighter background
+  base02: "#584F42" # Wing Shadow   - selection background
+  base03: "#887F71" # Screen Dust   - comments / muted text
+  base04: "#CBC2B3" # Wing Silver   - dark foreground
+  base05: "#EEE5D6" # Curtain Cream - default foreground
+  base06: "#F5EEE2" # Pillow Cotton - light foreground
+  base07: "#FBF6ED" # Filament      - brightest foreground
+
+  # --- scales, ocellus and porch bulb ---
+  base08: "#CCA88A" # Wing Band     - red / error
+  base09: "#EBB04E" # Porch Amber   - orange / accent
+  base0A: "#E0D0AD" # Chamois Scale - yellow / warning
+  base0B: "#C0B6A4" # Dry Scale     - green / success
+  base0C: "#8EC8CE" # Ocellus Glass - cyan / information
+  base0D: "#89B2BE" # Eyespot Rim   - blue / functions
+  base0E: "#B5AAA0" # Pin Pewter    - magenta / keywords
+  base0F: "#B89C7C" # Thorax Umber  - brown / special
+
+  # --- base24 extension ---
+  base10: "#292218" # Under Eaves   - darker background
+  base11: "#1B160F" # Unlit Hall    - darkest background
+  base12: "#E3BE9E" # Cinnamon Rim  - bright red
+  base13: "#F3E1B7" # Lamp Mica     - bright yellow
+  base14: "#D6CCB9" # Pale Scale    - bright green
+  base15: "#A9DFE5" # Clear Ocellus - bright cyan
+  base16: "#A2CAD7" # Glass Halo    - bright blue
+  base17: "#CBC0B6" # Silver Pin    - bright magenta

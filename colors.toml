@@ -1,0 +1,68 @@
+# Porchlight · OldJobobo
+# Raw-umber moth scales, translucent ocellus glass and one warm porch bulb.
+mode = "dark"
+
+accent = "#ebb04e"
+active_border_color = "#ebb04e"
+active_tab_background = "#584f42"
+cursor = "#fbf6ed"
+selection_background = "#584f42"
+selection_foreground = "#fbf6ed"
+
+background = "#383024"           # base00 · Moth Umber
+bg = "#383024"
+lighter_background = "#453c2f"   # base01 · Cedar Sash
+lighter_bg = "#453c2f"
+selection = "#584f42"            # base02 · Wing Shadow
+muted = "#887f71"                # base03 · Screen Dust
+dark_background = "#292218"      # base10 · Under Eaves
+dark_bg = "#292218"
+darker_background = "#1b160f"    # base11 · Unlit Hall
+darker_bg = "#1b160f"
+
+dark_foreground = "#cbc2b3"      # base04 · Wing Silver
+dark_fg = "#cbc2b3"
+foreground = "#eee5d6"           # base05 · Curtain Cream
+fg = "#eee5d6"
+light_foreground = "#f5eee2"     # base06 · Pillow Cotton
+light_fg = "#f5eee2"
+bright_foreground = "#fbf6ed"    # base07 · Filament
+bright_fg = "#fbf6ed"
+
+red = "#cca88a"                  # base08 · Wing Band
+orange = "#ebb04e"               # base09 · Porch Amber
+yellow = "#e0d0ad"               # base0A · Chamois Scale
+green = "#c0b6a4"                # base0B · Dry Scale
+cyan = "#8ec8ce"                 # base0C · Ocellus Glass
+blue = "#89b2be"                 # base0D · Eyespot Rim
+magenta = "#b5aaa0"              # base0E · Pin Pewter
+brown = "#b89c7c"                # base0F · Thorax Umber
+
+bright_red = "#e3be9e"           # base12 · Cinnamon Rim
+bright_yellow = "#f3e1b7"        # base13 · Lamp Mica
+bright_green = "#d6ccb9"         # base14 · Pale Scale
+bright_cyan = "#a9dfe5"          # base15 · Clear Ocellus
+bright_blue = "#a2cad7"          # base16 · Glass Halo
+bright_magenta = "#cbc0b6"       # base17 · Silver Pin
+
+# These stops also drive the borders in a Git installation.
+hyprland_active_border = "rgba(ebb04eff) rgba(ebb04eff) rgba(ebb04eff) rgba(f3e1b7ff) rgba(fbf6edff) rgba(cbc2b3ff) rgba(8ec8ceff) rgba(8ec8ceff) 18deg"
+hyprland_inactive_border = "rgba(887f71db)"
+
+# ANSI aliases
+color0 = "#383024"
+color1 = "#cca88a"
+color2 = "#c0b6a4"
+color3 = "#e0d0ad"
+color4 = "#89b2be"
+color5 = "#b5aaa0"
+color6 = "#8ec8ce"
+color7 = "#eee5d6"
+color8 = "#887f71"
+color9 = "#e3be9e"
+color10 = "#d6ccb9"
+color11 = "#f3e1b7"
+color12 = "#a2cad7"
+color13 = "#cbc0b6"
+color14 = "#a9dfe5"
+color15 = "#fbf6ed"
